@@ -4,9 +4,13 @@ I built and tested it on a simulator(Wokwi).
 
 ## Components:
 -ESP32 Chipset
+
 -3 Flex sensors
+
 -Breadboard + Jumper wires
+
 -Hand glove
+
 -A mobile phone to receive the messages
 
 
